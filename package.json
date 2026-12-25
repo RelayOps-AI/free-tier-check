@@ -1,0 +1,9 @@
+{
+  "name": "free-tier-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny public repository used to check RelayOps Code Assurance on public repositories.",
+  "type": "module",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
