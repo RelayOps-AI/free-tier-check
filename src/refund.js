@@ -5,3 +5,8 @@ export function refund(order, amount) {
   if (amount > order.paid) throw new Error("refund exceeds amount paid");
   return { ...order, refunded: amount, balance: order.paid - amount };
 }
+
+// Refunds everything that was paid.
+export function fullRefund(order) {
+  return refund(order, order.paid);
+}
